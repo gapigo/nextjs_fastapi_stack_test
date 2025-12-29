@@ -1,0 +1,53 @@
+# Bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Dependências / build
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+.wheels/
+pip-wheel-metadata/
+
+# Logs / testes
+*.log
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+.pytest_cache/
+nose2-junit.xml
+coverage.xml
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Config local
+.env
+.env.*
+*.sqlite3
+*.db
+
+# Ferramentas / IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# mypy / type-checkers
+.mypy_cache/
+.pytype/
+.pyre/
